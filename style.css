@@ -1,0 +1,74 @@
+/* Container */
+#todo-container {
+  width: 350px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+#todo-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Input + Button */
+#taskInput {
+  width: 70%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+#addTask {
+  padding: 10px 15px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addTask:hover {
+  background: #45a049;
+}
+
+/* Task List */
+#taskList {
+  margin-top: 20px;
+  list-style-type: none;
+  padding: 0;
+}
+
+#taskList li {
+  background: white;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Delete Button */
+#taskList li button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+#taskList li button:hover {
+  color: red;
+}
+.done{
+    text-decoration: line-through;
+    color: gray;
+}
